@@ -1,0 +1,15 @@
+{
+    "project": "U-Net from scratch on ADE20K",
+    "dataset": "ADE20K SceneParse150",
+    "num_classes": 150,
+    "image_size": 256,
+    "epochs": 30,
+    "base_channels": 16,
+    "best_val_miou_training": 0.12819026204943657,
+    "final_train_loss": 1.5055210755472368,
+    "final_val_loss": 1.5711923544406892,
+    "final_train_pixel_accuracy": 0.6275436412433766,
+    "final_val_pixel_accuracy": 0.6093521919071296,
+    "final_train_miou": 0.1550787081599212,
+    "final_val_miou": 0.12819026204943657
+}

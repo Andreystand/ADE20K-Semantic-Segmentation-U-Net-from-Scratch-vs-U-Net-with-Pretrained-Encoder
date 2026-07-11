@@ -1,0 +1,14 @@
+data/
+models/
+models_pretrained/
+
+*.pth
+*.pt
+*.zip
+
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+.env
+.venv/
