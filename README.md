@@ -277,17 +277,16 @@ pip install -r requirements.txt
 ```
 
 Main dependencies:
+- text
+- torch
+- torchvision
+- numpy
+- matplotlib
+- Pillow
+- tqdm
+- requests
+- segmentation-models-pytorch
 
-```text
-torch
-torchvision
-numpy
-matplotlib
-Pillow
-tqdm
-requests
-segmentation-models-pytorch
-```
 
 ## How to Run
 
@@ -307,20 +306,14 @@ The custom U-Net from scratch successfully learned semantic segmentation pattern
 - Validation pixel accuracy: 0.6018
 - Validation mIoU:           0.1103
 
-
 The U-Net with an ImageNet-pretrained ResNet18 encoder achieved better results:
 - Validation pixel accuracy: 0.7029
 - Validation mIoU:           0.1510
  
-
 The pretrained model performed better despite training for fewer epochs.
-
 This demonstrates that transfer learning is highly useful for semantic segmentation, especially on complex datasets with many classes and limited training resources.
 
 ## Skills Demonstrated
-
-This project demonstrates practical computer vision and deep learning skills:
-
 - semantic segmentation
 - custom PyTorch Dataset
 - mask preprocessing
